@@ -1,0 +1,9 @@
+# Source files the site doesn't use
+/btc_style_guide.pdf
+/btc_logo.png
+
+# Full-size original photos (the site uses the smaller JPGs)
+/photos/*.png
+
+# System files
+.DS_Store
